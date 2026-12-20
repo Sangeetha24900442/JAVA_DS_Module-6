@@ -20,8 +20,8 @@ To write a C program to implement Tower of Hanoi
 ```
 /*
 Program to to count the number of digits in an integer
-Developed by: Kshira K
-RegisterNumber: 212224040166
+Developed by: Sangeetha S
+RegisterNumber:  212224040287
 */
 
 import java.util.Scanner;

@@ -20,8 +20,8 @@ To write a java function to evaluate weather the given Matrix A has all odd numb
 ```
 /*
 Program to ind the nature of resultant matrrix.
-Developed by: Kshira K
-RegisterNumber: 212224040166
+Developed by: Sangeetha S
+RegisterNumber:  212224040287
 */
 
 import java.util.Scanner;
